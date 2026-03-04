@@ -1,0 +1,8 @@
+{
+  "name": "pdf-chatbot",
+  "version": "1.0.0",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20231218.0",
+    "typescript": "^5.2.0"
+  }
+}

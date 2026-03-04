@@ -1,0 +1,78 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fafafa;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+#upload-section {
+  margin-bottom: 20px;
+}
+
+#upload-section label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+#pdf-status {
+  margin-top: 8px;
+  font-size: 0.9em;
+  min-height: 20px;
+}
+
+#pdf-status.loading { color: #888; }
+#pdf-status.success { color: #2a7a2a; }
+#pdf-status.error   { color: #c0392b; }
+
+textarea {
+  width: 100%;
+  height: 80px;
+  margin-top: 10px;
+  padding: 8px;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1em;
+  resize: vertical;
+}
+
+textarea:disabled {
+  background: #f0f0f0;
+  color: #aaa;
+}
+
+button {
+  margin-top: 10px;
+  padding: 8px 18px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+button:disabled {
+  background: #93c5fd;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+#response {
+  margin-top: 20px;
+  background: #f2f2f2;
+  padding: 14px;
+  border-radius: 4px;
+  white-space: pre-wrap;
+  min-height: 40px;
+  line-height: 1.5;
+}
